@@ -68,7 +68,7 @@ npx skills add raythunder/skills --skill init-docs
 git clone git@github.com:raythunder/skills.git
 ```
 
-### 安装到本地 Codex 全局
+### 安装到本地全局技能目录
 
 如果你当前就在这个仓库目录里，直接执行：
 

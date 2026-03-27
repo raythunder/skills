@@ -68,7 +68,7 @@ If you maintain this repository, you can clone it locally:
 git clone git@github.com:raythunder/skills.git
 ```
 
-### Install Into Global Codex Skills
+### Install Into The Global Skills Directory
 
 If you are already in this repository directory:
 
