@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "organization": "Custom Skills",
   "date": "March 2026",
-  "abstract": "Git-only commit skill. It teaches the agent to inspect staged and unstaged changes, detect mixed concerns, suggest atomic commit groups, generate conventional commit messages from the real diff, preserve local hooks by default, and report exactly what was committed and what remains.",
+  "abstract": "Git-only commit skill. It teaches the agent to inspect staged and unstaged changes, detect mixed concerns, infer the user's usual commit language from repository evidence such as README files and recent history, generate conventional commit messages from the real diff, preserve local hooks by default, and report exactly what was committed and what remains.",
   "references": [
     "references/workflow.md"
   ]
