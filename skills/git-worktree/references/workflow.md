@@ -13,14 +13,14 @@
 默认把新 worktree 放到：
 
 ```text
-../.zcf/<project>/<name>
+../.worktrees/<project>/<name>
 ```
 
 这里的 `<project>` 必须来自主仓库目录名，而不是当前 worktree 目录名。
 
 ## Path Handling Rule
 
-无论当前是在主仓库还是已有 worktree 里执行，都先解析主仓库根目录，再拼出绝对路径。不要直接拿相对路径做 `git worktree add`，否则很容易生成嵌套的 `.zcf` 目录。
+无论当前是在主仓库还是已有 worktree 里执行，都先解析主仓库根目录，再拼出绝对路径。不要直接拿相对路径做 `git worktree add`，否则很容易生成嵌套的 `.worktrees` 目录。
 
 ## Decision Order
 

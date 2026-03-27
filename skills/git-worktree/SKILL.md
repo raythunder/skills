@@ -18,9 +18,9 @@ Use this skill when the user wants parallel branches without duplicating the who
 
 ## Operating Rules
 
-- Default new worktrees to `../.zcf/<project>/<name>`.
+- Default new worktrees to `../.worktrees/<project>/<name>`.
 - Prefer creating a dedicated branch for each worktree.
-- Never create nested `.zcf` paths from a relative path mistake.
+- Never create nested `.worktrees` paths from a relative path mistake.
 - Do not remove a worktree that still has uncommitted changes without explicit confirmation.
 - Treat environment file copying as opt-in logic driven by repo conventions, not a blind copy of secrets.
 
