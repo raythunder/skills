@@ -40,7 +40,7 @@ If you are working on a specific skill, jump into `skills/<skill-name>/SKILL.md`
 | `git-commit` | Generate clear commit messages from real Git changes and suggest split commits when the diff mixes concerns. |
 | `git-rollback` | Roll a branch back safely and help choose between `reset` and `revert`. |
 | `git-worktree` | Manage Git worktrees with a structured layout, including creation, cleanup, and migration of uncommitted changes. |
-| `init-docs` | Initialize or refine repository documentation around a short `AGENTS.md`, a top-level `ARCHITECTURE.md`, and layered `docs/` entry files. |
+| `init-docs` | Initialize or refine repository documentation around a short `AGENTS.md`, a top-level `ARCHITECTURE.md`, layered `docs/` entry files, and optional root `PLANS.md` execution-plan support when the repo needs it. |
 
 ## Installation
 
@@ -89,6 +89,14 @@ npx skills add . --global --yes
 ```
 
 After installation, restart your terminal or app so the new skills are reloaded.
+
+## `init-docs` Usage Examples
+
+Add this prompt to your global `AGENTS.md`:
+
+```text
+When the task is about documentation structure, or before a large feature or refactor to decide whether the repo needs PLANS.md and docs/exec-plans, always use the init-docs skill.
+```
 
 ## Repository Layout
 

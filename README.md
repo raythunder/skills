@@ -40,7 +40,7 @@
 | `git-commit` | 基于真实 Git 改动生成清晰提交信息，并在需要时建议拆分提交。 |
 | `git-rollback` | 安全回滚分支到旧版本，帮助判断该用 `reset` 还是 `revert`。 |
 | `git-worktree` | 用结构化目录管理 Git worktree，支持创建、清理和迁移未提交改动。 |
-| `init-docs` | 初始化或整理仓库文档结构，围绕简洁的 `AGENTS.md`、顶层 `ARCHITECTURE.md` 和分层的 `docs/` 入口来组织文档。 |
+| `init-docs` | 初始化或整理仓库文档结构，围绕简洁的 `AGENTS.md`、顶层 `ARCHITECTURE.md`、分层的 `docs/` 入口，并在需要时补上根目录 `PLANS.md` 与执行计划体系。 |
 
 ## 安装
 
@@ -89,6 +89,14 @@ npx skills add . --global --yes
 ```
 
 安装完成后，重启终端或者应用，让新技能被重新加载。
+
+## `init-docs` 使用示例
+
+在全局 `AGENTS.md` 里面添加这句提示：
+
+```text
+整理文档结构，或在大型功能/重构开始前判断是否需要 PLANS.md 与 docs/exec-plans 时，始终先使用 init-docs 技能。
+```
 
 ## 仓库结构
 

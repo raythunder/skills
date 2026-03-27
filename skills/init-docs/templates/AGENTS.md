@@ -12,6 +12,10 @@ Read in this order:
 
 If repo docs and code disagree, trust the code, then update the docs.
 
+## ExecPlans
+
+When writing complex features or significant refactors, use an execution plan that follows the repo-root `PLANS.md` rulebook.
+
 ## Working Priority
 
 - state the active implementation path
