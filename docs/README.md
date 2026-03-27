@@ -2,13 +2,18 @@
 
 This directory is the documentation entry point for the repository.
 
+## Language Entry
+
+- 中文主页: [`../README.md`](../README.md)
+- English homepage: [`../README.en.md`](../README.en.md)
+
 ## Read By Task
 
 ### Understand the repository quickly
 
 1. `../AGENTS.md`
 2. `../ARCHITECTURE.md`
-3. `../README.md`
+3. `../README.md` or `../README.en.md`
 
 ### Work on a specific skill
 
