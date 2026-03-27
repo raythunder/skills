@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "organization": "Custom Skills",
+  "date": "March 2026",
+  "abstract": "Structured Git worktree skill. It teaches the agent to create and manage worktrees under a sibling .zcf directory, detect the main repo even from inside a worktree, use absolute paths to avoid nested path bugs, and optionally migrate uncommitted work with clear safety checks.",
+  "references": [
+    "references/workflow.md"
+  ]
+}

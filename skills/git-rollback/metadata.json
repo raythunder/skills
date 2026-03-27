@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "organization": "Custom Skills",
+  "date": "March 2026",
+  "abstract": "Safe Git rollback skill. It helps the agent preview and execute branch rollback by explicitly selecting the branch and target revision, choosing between reset and revert, handling protected branches carefully, and making push consequences visible before any destructive action.",
+  "references": [
+    "references/workflow.md"
+  ]
+}

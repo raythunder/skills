@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "organization": "Custom Skills",
+  "date": "March 2026",
+  "abstract": "Documentation architecture skill for AI agents working in existing repositories. It guides the agent to inspect the current doc layout, define completion before editing, create the minimum useful structure around AGENTS.md, ARCHITECTURE.md, and docs/README.md, preserve compatible paths, and verify the result before handoff.",
+  "references": [
+    "references/workflow.md",
+    "references/naming-and-scope.md"
+  ]
+}

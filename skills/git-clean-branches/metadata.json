@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "organization": "Custom Skills",
+  "date": "March 2026",
+  "abstract": "Safe Git branch cleanup skill. It guides the agent to refresh refs, infer or confirm a base branch, exclude protected branches, distinguish merged branches from stale branches, preview deletions first, and only remove local or remote branches when that action is explicitly approved.",
+  "references": [
+    "references/workflow.md"
+  ]
+}

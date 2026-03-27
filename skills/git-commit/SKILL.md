@@ -1,0 +1,32 @@
+---
+name: git-commit
+description: Create clear Git commits from real staged or unstaged changes, with split-commit suggestions, conventional commit messages, optional emoji, and safe handling of amend or hook skipping. Use when the user asks to 提交代码, 写提交信息, conventional commit, 拆分提交, amend 提交, or run git commit well.
+---
+
+# Git Commit
+
+Use this skill when a commit needs to be accurate, atomic, and based on Git evidence instead of guesswork.
+
+## Core Workflow
+
+1. Read `references/workflow.md`.
+2. Inspect repository state before touching the index or commit message.
+3. Compare staged and unstaged changes separately.
+4. Suggest split commits when the diff mixes unrelated concerns.
+5. Generate the commit message from the actual diff and recent repo language.
+6. Respect local hooks by default and verify the result after committing.
+
+## Operating Rules
+
+- Default to atomic commits.
+- Prefer keeping unrelated changes out of the same commit.
+- Do not use `--no-verify`, `--amend`, `--signoff`, or bulk staging unless the user explicitly asked.
+- Do not edit working tree files just to make the commit cleaner.
+- If the repo is in merge, rebase, or conflict state, stop and explain the blocker first.
+
+## What Good Output Looks Like
+
+- A short explanation of whether the diff should be one commit or several
+- A proposed or executed commit headline and body
+- The exact staging and commit actions taken
+- A note about anything left uncommitted after the operation
