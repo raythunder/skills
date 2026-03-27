@@ -7,6 +7,16 @@
 - 技能可以附带 `metadata.json`
 - 额外资料放在技能自己的目录里，例如 `references/`、`templates/`、`scripts/`
 
+## 文档入口
+
+如果你要理解这个仓库本身，而不是某一个具体技能，按这个顺序看：
+
+1. `docs/README.md`
+2. `ARCHITECTURE.md`
+3. `AGENTS.md`
+
+如果你要处理某一个技能，再进入对应的 `skills/<skill-name>/SKILL.md` 和它同目录下的资料。
+
 ## 技能
 
 | 技能 | 说明 |
@@ -68,6 +78,8 @@ npx skills add . --global --yes
 ## 仓库结构
 
 ```text
+docs/
+  README.md
 skills/
   git-clean-branches/
     SKILL.md

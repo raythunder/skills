@@ -1,31 +1,49 @@
-# Repository Layout
+# Skills Repository Architecture Map
 
-This repo is organized as a standard installable GitHub skills repository.
+This file is the short architecture entry point for the repository.
 
-## Source of Truth
+## Current System Shape
 
-- `skills/` contains the publishable skills
-- each skill folder is self-contained and can include optional packaged metadata such as `metadata.json`
+- the active implementation path is `skills/`
+- each skill directory is a self-contained publishable package
+- root files explain how to use and maintain the repository
+- `docs/` now acts as the documentation entry layer for repo-wide guidance
+
+## Source Of Truth
+
+- packaged skill content lives under `skills/<skill-name>/`
+- repo-wide navigation lives in `AGENTS.md`, `ARCHITECTURE.md`, `README.md`, and `docs/README.md`
 - installability is validated with `npx skills add . --list`
 
-## Structure
+## Repository Layout
 
-- `README.md`
-  - public repo entry and install instructions
-- `skills/`
-  - installable skills only
-- non-skill root files
-  - optional repo metadata or local helper files that do not affect installation
+```text
+.
+├── README.md
+├── AGENTS.md
+├── ARCHITECTURE.md
+├── docs/
+│   └── README.md
+└── skills/
+    ├── git-clean-branches/
+    ├── git-commit/
+    ├── git-rollback/
+    ├── git-worktree/
+    └── init-docs/
+```
 
-## Current Skill Path
+## Skill Package Model
 
-- `skills/git-clean-branches/`
-- `skills/git-commit/`
-- `skills/git-rollback/`
-- `skills/git-worktree/`
-- `skills/init-docs/`
+- `SKILL.md` defines how the skill should be applied
+- `metadata.json` provides packaged metadata when present
+- `references/`, `templates/`, and `scripts/` stay with the skill that needs them
+- skill folders are intended to remain stable once published
 
-That path is the published path that should stay stable once the repo is on GitHub.
+## Read By Need
+
+- use `README.md` for public install and usage instructions
+- use `docs/README.md` for repository documentation routing
+- use `skills/<skill-name>/SKILL.md` for task-specific execution details
 
 ## Published Remote
 
