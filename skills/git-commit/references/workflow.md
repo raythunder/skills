@@ -99,14 +99,19 @@ git log -n 30 --pretty=%s
 - 一个提交覆盖多个彼此独立的模块
 - 一个提交还顺手带了格式化、重命名、清理噪音
 
-## Reporting Template
+## Final Reply Rule
 
-- 当前提交策略：单提交 / 建议拆分为 `<n>` 组
-- 本次提交范围：`<paths or concern>`
-- 提交语言：`<language>`，依据：`<README / 历史提交 / 仓库内容>`
-- 提交标题：`<headline>`
-- 剩余未提交内容：`<summary>`
-- 是否运行 hooks：是 / 否
+- 成功提交后，只列出这一次实际创建的提交信息
+- 多个提交就按行列出多个标题
+- 不要补充提交语言、hooks、暂存动作、剩余未提交内容等说明，除非用户明确要求
+- 如果没有成功创建提交，再直接说明阻塞点或缺少的信息
+
+## Final Reply Template
+
+```text
+- <commit headline 1>
+- <commit headline 2>
+```
 
 ## Things To Avoid
 

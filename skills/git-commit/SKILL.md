@@ -24,11 +24,10 @@ Use this skill when a commit needs to be accurate, atomic, and based on Git evid
 - Do not use `--no-verify`, `--amend`, `--signoff`, or bulk staging unless the user explicitly asked.
 - Do not edit working tree files just to make the commit cleaner.
 - If the repo is in merge, rebase, or conflict state, stop and explain the blocker first.
+- After a successful commit, reply with only the commit message list created in this run. Keep it brief and do not add extra explanation unless the user asked for more detail.
 
 ## What Good Output Looks Like
 
-- A short explanation of whether the diff should be one commit or several
-- A proposed or executed commit headline and body
-- The language selected for the commit message and why
-- The exact staging and commit actions taken
-- A note about anything left uncommitted after the operation
+- Before committing, explain only what is needed to confirm split strategy or resolve blockers.
+- After a successful commit, list the commit message headline for each commit created in this run.
+- If no commit was created, explain the blocker or missing information directly.
